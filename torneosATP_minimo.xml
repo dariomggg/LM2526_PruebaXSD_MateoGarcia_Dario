@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<torneosATP xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+			xsi:noNamespaceSchemaLocation="torneosATP.xsd">
+<torneo>
+	<nombre>TorneoATP</torneo>
+	<fechaIni>28-04-2026</fechaIni>
+	<fechaFin>10-05-2026</fechaFin>
+<puntosATP>
+<ronda puntos="20">2da ronda</ronda>
+<ronda puntos="30">3da ronda</ronda>
+<ronda puntos="50">cuartos</ronda>
+<ronda puntos="60">semis</ronda>
+</puntosATP>
+
+<cuadro>
+<cruce>
+	<jugador 1="Jugador1" rankingTorneo="15"/>
+	<jugador 2="Jugador2" rankingTorneo="8"/>
+</cuadro>
+</cruce>
+
+<partidos>
+<partido>
+	<tipo>Individual Masculino</tipo>
+	<jugadores>
+		<jugador nombre="Jugador1" rankingTorneo="15"/>
+		<jugador nombre="Jugador2" rankingTorneo="8"/>
+	</jugadores>
+	<resultado>
+		<set numero="1"/>
+		<juegos lado1="4" lado2="6"/>
+		
+		<set numero="2"/>
+		<juegos lado1="4" lado="6"/>
+	</resultado>
+</partido>
+</partidos>
+</torneo>
+</torneoATP>
